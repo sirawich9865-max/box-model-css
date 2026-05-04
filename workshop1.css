@@ -1,0 +1,37 @@
+
+ * {
+    box-sizing: border-box;
+    margin: 0px 100px;
+    padding: 0;
+}
+
+
+.notice {
+    border: 2px solid blue;
+    background: aquamarine;
+    padding: 20px 24px;
+    margin: 178px;
+    width: 100px;
+    height: 0px;
+}
+
+.notice-title {
+    color: rgb(10, 82, 184);
+    margin-bottom: 10px;
+    padding: 15px 20px 5px;
+}
+
+.notice-body {
+    color: rgb(30, 58, 138);
+    padding: 15px 20px
+
+}
+
+.button {
+    margin: 100px 100px;
+} 
+
+
+
+
+
